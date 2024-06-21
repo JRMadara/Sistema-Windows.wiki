@@ -1,4 +1,4 @@
-# Redes de Computadores II
+# Sistemas Distribuídos
 ![](https://oimparcial.com.br/app/uploads/2017/08/ifms.jpg)
 
 **Disciplina: Redes de Computadores II**
